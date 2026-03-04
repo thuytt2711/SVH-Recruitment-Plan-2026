@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo Cáo Phê Duyệt Tuyển Dụng SVH 2026 - SVH Holdings</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        svh: {
+                            navy: '#1e3a8a',
+                            gold: '#f59e0b',
+                            slate: '#334155',
+                            emerald: '#10b981',
+                            bg: '#f8fafc',
+                            card: '#ffffff'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 700px;
+            margin: auto;
+            height: 350px;
+        }
+        .synergy-card {
+            transition: all 0.3s ease;
+        }
+        .synergy-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .gradient-border {
+            border-image: linear-gradient(to right, #1e3a8a, #f59e0b) 1;
+        }
+        html { scroll-behavior: smooth; }
+        .table-container {
+            overflow-x: auto;
+            background: white;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+        table { width: 100%; border-collapse: collapse; }
+        th { background: #1e3a8a; color: white; text-align: left; padding: 12px; font-size: 0.75rem; text-transform: uppercase; }
+        td { padding: 12px; border-bottom: 1px solid #e2e8f0; font-size: 0.8rem; vertical-align: top; }
+        .sticky-col { position: sticky; left: 0; background: white; font-weight: bold; }
+/* === MATRIX VISUAL EMPHASIS UPDATE === */
+.matrix-table th:first-child,
+.matrix-table td.sticky-col {
+    background: #1e3a8a;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.row-phase td {
+    background: #1e3a8a;
+    color: #ffffff;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.85rem;
+}
+
+.row-total td {
+    background: #0f172a;
+    color: #ffffff;
+    font-weight: 800;
+}
+
+.row-total td:last-child {
+    background: #f59e0b;
+    color: #1e3a8a;
+    font-weight: 900;
+    font-size: 1.25rem;
+}
+    </style>
+</head>
+<body class="bg-svh-bg text-svh-slate font-sans antialiased">
+
+    <!-- 
+    PALETTE SELECTION: Energetic & Professional (Navy #1e3a8a, Gold #f59e0b)
+    NO SVG OR MERMAID CONFIRMATION: I confirm NO SVG and NO Mermaid JS are used in this file.
+    NARRATIVE STRATEGY:
+    1. Executive Context: SVH 2026 high-speed recruitment system.
+    2. Pillar & Satellite Ecosystem: Structural synergy.
+    3. The Alliance Model (A1+A2+A3): Skill-based complementary teamwork.
+    4. Financial Stewardship: Detailed incentive and investment tables.
+    5. Operational Matrix: Detailed mapping of daily agile tasks to KPIs.
+    -->
+
+    <header class="bg-svh-navy text-white pt-24 pb-32 px-6 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-svh-gold/10 rounded-full -mr-32 -mt-32"></div>
+        <div class="max-w-6xl mx-auto relative z-10 text-center lg:text-left">
+            <div class="inline-block px-4 py-1 rounded-full bg-svh-gold/20 text-svh-gold border border-svh-gold/30 text-[10px] font-bold uppercase tracking-[0.2em] mb-6">Tài liệu trình phê duyệt chiến lược 2026</div>
+            <h1 class="text-4xl md:text-6xl font-heading font-extrabold mb-6 leading-tight uppercase">
+                Hệ Sinh Thái <br><span class="text-svh-gold">Tuyển Dụng Tổng Lực</span>
+            </h1>
+            <p class="text-lg md:text-xl text-blue-100/80 max-w-2xl font-light mb-10">
+                Xây dựng hệ thống chủ động kiến tạo, tối ưu nguồn lực 82 triệu VNĐ/năm để chiếm lĩnh thị trường nhân tài BĐS.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                <a href="#chien-luoc" class="bg-svh-gold text-svh-navy px-8 py-4 rounded-xl font-bold hover:shadow-2xl hover:shadow-svh-gold/40 transition-all text-center">Xem Chiến Lược</a>
+                <div class="flex items-center gap-4 px-6 py-4 bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm">
+                    <span class="text-svh-gold font-bold">KPI 2026:</span>
+                    <span class="font-medium">+150 Onboard / Năm</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 -mt-16 pb-24 space-y-24">
+
+        <!-- Section 1: Strategic Vision -->
+        <section id="chien-luoc" class="space-y-10">
+            <div class="bg-white rounded-[2.5rem] shadow-2xl p-8 md:p-12 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-svh-navy via-svh-gold to-svh-emerald"></div>
+                
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div class="space-y-6">
+                        <h2 class="text-3xl font-heading font-extrabold text-svh-navy leading-tight uppercase">
+                            Mô hình Đa Trụ Cột <br><span class="text-svh-gold">& Vệ Tinh Truyền Thông</span>
+                        </h2>
+                        <p class="text-gray-600 leading-relaxed">
+                            Kế hoạch không chỉ dừng lại ở việc tìm người, mà là xây dựng một <b class="text-svh-navy font-bold text-lg underline decoration-svh-gold/30">Hệ sinh thái bổ trợ</b>. 3 trụ cột A-B-C đảm nhận việc thực thi trực diện, mở rộng quy mô và đột phá công nghệ, trong khi Vệ tinh D đóng vai trò "nâng đỡ", tạo niềm tin và tăng tốc độ hiện thực hóa kế hoạch.
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="p-4 bg-svh-light rounded-xl border-l-4 border-svh-navy">
+                                <h4 class="font-bold text-svh-navy text-sm uppercase mb-1">Pillar A: Trực Diện (70%)</h4>
+                                <p class="text-[11px] text-gray-500 italic leading-snug">Mũi nhọn săn tìm trực tiếp A1, A2, A3 chủ động qua Job post, Hunting.</p>
+                            </div>
+                            <div class="p-4 bg-svh-light rounded-xl border-l-4 border-svh-gold">
+                                <h4 class="font-bold text-svh-navy text-sm uppercase mb-1">Pillar B: Hợp Nhất (20%)</h4>
+                                <p class="text-[11px] text-gray-500 italic leading-snug">Ngoại giao sàn, sáp nhập sàn F2, F3.</p>
+                            </div>
+                            <div class="p-4 bg-svh-light rounded-xl border-l-4 border-svh-emerald">
+                                <h4 class="font-bold text-svh-navy text-sm uppercase mb-1">Pillar C: Đột Phá (10%)</h4>
+                                <p class="text-[11px] text-gray-500 italic leading-snug">Vận hành Zalo Mini App CTV & Gamification để quét data thị trường.</p>
+                            </div>
+                            <div class="p-4 bg-blue-50 rounded-xl border-l-4 border-svh-accent">
+                                <h4 class="font-bold text-svh-navy text-sm uppercase mb-1">Satellite D: Vệ Tinh</h4>
+                                <p class="text-[11px] text-gray-500 italic leading-snug">Truyền thông đa kênh bảo chứng niềm tin (FB, TikTok, <b>Instagram</b>, Threads, LinkedIn).</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="chart-container">
+                            <canvas id="pillarChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Section 2: Teamwork Synergy - Updated -->
+        <section id="synergy" class="space-y-12">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <h2 class="text-3xl font-heading font-extrabold text-svh-navy">Liên Minh Chiến Lược A1 - A2 - A3</h2>
+                <p class="text-gray-500">Thị trường BĐS 2026 đòi hỏi Sale phát triển đa kỹ năng & am hiểu Pháp lý. Mô hình teamwork sẽ giúp các cá nhân bù khuyết hoàn hảo cho nhau.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="synergy-card bg-white p-8 rounded-3xl shadow-xl border-t-8 border-svh-navy">
+                    <div class="text-4xl mb-4 text-center">🦅</div>
+                    <h3 class="text-xl font-heading font-bold text-svh-navy mb-3 text-center">A1: Chiến Binh Dày Dạn</h3>
+                    <ul class="text-xs text-gray-600 space-y-2">
+                        <li>● <b>Lợi thế:</b> Giàu kinh nghiệm thực chiến, am hiểu pháp lý sâu, sở hữu tệp data khách quen chất lượng.</li>
+                        <li>● <b>Vai trò:</b> "Đầu tàu" dẫn dắt, bảo chứng uy tín cho các thương vụ lớn và truyền dạy bản lĩnh nghề cho nhóm mới.</li>
+                    </ul>
+                </div>
+                <div class="synergy-card bg-white p-8 rounded-3xl shadow-xl border-t-8 border-svh-gold">
+                    <div class="text-4xl mb-4 text-center">🦾</div>
+                    <h3 class="text-xl font-heading font-bold text-svh-navy mb-3 text-center">A2: Nhân Tố Chuyên Nghiệp</h3>
+                    <ul class="text-xs text-gray-600 space-y-2">
+                        <li>● <b>Lợi thế:</b> Kỹ năng bán hàng bài bản từ các ngành tài chính, khả năng phân tích dòng tiền & bài toán đầu tư cực tốt.</li>
+                        <li>● <b>Vai trò:</b> Lực lượng thực thi chính, mở rộng tệp khách hàng tiềm năng mới dựa trên tư duy tài chính hiện đại.</li>
+                    </ul>
+                </div>
+                <div class="synergy-card bg-white p-8 rounded-3xl shadow-xl border-t-8 border-svh-emerald">
+                    <div class="text-4xl mb-4 text-center">⚡</div>
+                    <h3 class="text-xl font-heading font-bold text-svh-navy mb-3 text-center">A3: Động Lực Số (Gen Z)</h3>
+                    <ul class="text-xs text-gray-600 space-y-2">
+                        <li>● <b>Lợi thế:</b> Làm chủ công nghệ số, AI và các nền tảng MXH. Nhạy bén với xu hướng thị trường cực nhanh.</li>
+                        <li>● <b>Vai trò:</b> Bổ trợ hoạt động truyền thông, marketing cá nhân hóa cho cả team và cập nhật các xu hướng chốt khách 4.0.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="bg-svh-navy text-white p-8 rounded-[2rem] shadow-xl text-center">
+                <p class="text-lg font-medium italic">"Liên minh A1 (Kinh nghiệm) + A2 (Tài chính) + A3 (Công nghệ) tạo nên sức mạnh tuyệt đối, rút ngắn thời gian thành công của mỗi cá nhân."</p>
+            </div>
+        </section>
+
+       	<!-- Section 3: Satellite D -->
+        <section id="satellite" class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="order-2 lg:order-1">
+                <div class="chart-container">
+                    <canvas id="targetChart"></canvas>
+                </div>
+            </div>
+            <div class="order-1 lg:order-2 space-y-6">
+                <h2 class="text-3xl font-heading font-extrabold text-svh-navy leading-tight">
+                    Vệ Tinh D: <br><span class="text-svh-gold">Lớp Bảo Chứng Niềm Tin</span>
+                </h2>
+                <p class="text-gray-600 leading-relaxed">
+                    Vệ tinh truyền thông không chỉ là kênh đăng bài, mà là <b class="font-bold italic">đòn bẩy tâm lý</b>. Nó "nâng đỡ" kế hoạch tuyển dụng bằng cách:
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex gap-4">
+                        <div class="w-6 h-6 rounded-full bg-svh-gold flex items-center justify-center shrink-0">⭐</div>
+                        <p class="text-sm text-gray-700"><strong>Xây dựng uy tín:</strong> Boss Branding giúp A1 & B thấy được tầm vóc lãnh đạo.</p>
+                    </li>
+                    <li class="flex gap-4">
+                        <div class="w-6 h-6 rounded-full bg-svh-gold flex items-center justify-center shrink-0">⭐</div>
+                        <p class="text-sm text-gray-700"><strong>Chứng thực thành công:</strong> Profile Mentor giúp A2 vượt qua nỗi sợ chuyển ngành.</p>
+                    </li>
+                    <li class="flex gap-4">
+                        <div class="w-6 h-6 rounded-full bg-svh-gold flex items-center justify-center shrink-0">⭐</div>
+                        <p class="text-sm text-gray-700"><strong>Tạo phễu tự nhiên:</strong> Thu hút Gen Z qua nội dung Lifestyle & Công nghệ.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+
+     <!-- Section 4: Nguồn Lực Thực Thi & Cơ Chế Phân Bổ (ADJUSTED) -->
+        <section id="budget" class="space-y-12">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <h2 class="text-3xl font-heading font-extrabold text-svh-navy uppercase">Nguồn Lực Thực Thi & Cơ Chế Phân Bổ</h2>
+                <p class="text-gray-500 italic">Mô hình HRM chỉ huy trực tiếp - Chuyên viên Phát triển Nhân tài hỗ trợ phối hợp đội ngũ hiện tại.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-5 gap-8">
+                <!-- Nhân sự đề xuất -->
+                <div class="lg:col-span-2 space-y-6">
+                    <div class="bg-white p-8 rounded-3xl shadow-xl border border-gray-100 h-full">
+                        <h3 class="text-xl font-heading font-bold text-svh-navy mb-6 uppercase tracking-tight">Cấu trúc nhân sự</h3>
+                        <div class="p-6 bg-svh-light rounded-2xl border-l-4 border-svh-gold mb-6">
+                            <h4 class="font-bold text-svh-navy uppercase text-[11px] mb-1">Chuyên viên Phát triển Nhân tài</h4>
+                            <p class="text-[11px] text-gray-600 leading-relaxed">Tuyển mới; Lương cứng 15M - 18M; Cộng sự trực tiếp của HRM, chịu trách nhiệm thực thi Trụ cột A và giám sát vận hành team.</p>
+                        </div>
+                        <div class="space-y-3 text-sm">
+                            <div class="flex justify-between border-b pb-2">
+                                <span class="text-gray-500 font-medium">Người chỉ đạo</span>
+                                <span class="font-bold">HRM</span>
+                            </div>
+                            <div class="space-y-2 mt-4">
+                                <p class="text-xs font-bold text-svh-navy uppercase">Phối hợp team HCNS (05 NS):</p>
+                                <ul class="text-[10px] text-gray-500 space-y-2 italic leading-relaxed">
+                                    <li>● <b>NSTH (Điều phối):</b> Tổng hợp số liệu, quản trị hạ tầng, <b>Bump bài</b> Top Group.</li>
+                                    <li>● <b>Team Vệ tinh:</b> Posting trực diện, Seeding điều hướng & thăm văn phòng.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cơ chế Quỹ thưởng - Spreadsheet Style with Merge -->
+                <div class="lg:col-span-3">
+                    <div class="bg-white rounded-[2rem] shadow-xl border border-gray-200 overflow-hidden h-full">
+                        <div class="bg-svh-navy p-4 text-white text-center">
+                            <h3 class="font-heading font-bold uppercase text-sm tracking-widest">Cơ Chế Quỹ Thưởng Tuyển Dụng (Incentive Pool)</h3>
+                        </div>
+                        <div class="p-4 overflow-x-auto">
+                            <table class="sheet-table">
+                                <thead>
+                                    <tr>
+                                        <th class="sheet-header-main" colspan="4">QUY TẮC KPI VÀ KHỐNG CHẾ TRẦN</th>
+                                        <th class="sheet-header-main" colspan="3">CƠ CHẾ THƯỞNG VÀ BONUS</th>
+                                    </tr>
+                                    <tr>
+                                        <th width="20%">Nhóm Ứng Viên</th>
+                                        <th width="10%">Target</th>
+                                        <th width="15%">Quy tắc tính</th>
+                                        <th width="15%">Cách tính % HT</th>
+                                        <th width="25%">Đơn Giá Mốc (VNĐ)</th>
+                                        <th width="5%">Hệ số</th>
+                                        <th width="10%">Thưởng Deal Đầu</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="font-bold cell-left">A1: Cựu binh/Leader</td>
+                                        <td>3</td>
+                                        <td class="italic">Không trần</td>
+                                        <td>Số thực tế</td>
+                                        <td rowspan="3" class="bg-blue-50 text-svh-navy font-medium text-left p-4">
+                                            <div class="space-y-1 text-[0.65rem]">
+                                                <p>● < KPI 70%: <b class="text-red-500">0đ</b></p>
+                                                <p>● 70% - 89%: <b>300.000</b></p>
+                                                <p>● 90% - 100%: <b>400.000</b></p>
+                                                <p class="text-svh-gold">● Trên 100%: <b>500.000</b></p>
+                                                <p class="text-svh-gold">● Trên 120%: <b>600.000</b></p>
+                                            </div>
+                                        </td>
+                                        <td>1.0</td>
+                                        <td rowspan="3" class="font-bold text-svh-emerald bg-emerald-50">+ 500k</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="font-bold cell-left">A2: Sale Chuyển ngành</td>
+                                        <td>6</td>
+                                        <td class="italic">Không trần</td>
+                                        <td>Số thực tế</td>
+                                        <td>1.0</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="font-bold cell-left">A3: Gen Z/Năng động</td>
+                                        <td>6</td>
+                                        <td class="italic text-red-500">Trần 6</td>
+                                        <td>Min(Thực tế, 6)</td>
+                                        <td>1.0</td>
+                                    </tr>
+                                    <tr class="bg-slate-50">
+                                        <td class="font-bold text-svh-navy">TỔNG CỘNG</td>
+                                        <td class="font-bold">15</td>
+                                        <td colspan="2" class="text-[0.6rem] italic text-gray-500">* Chỉ trần A3 để thúc đẩy A1, A2</td>
+                                        <td colspan="3" class="cell-highlight text-svh-navy text-[0.65rem]">Tuyển GĐKD: Hệ số x3.0 (Tương đương 900k - 1.8M/người)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="px-6 pb-6 pt-2">
+                            <p class="text-[0.65rem] text-gray-400 leading-relaxed italic">
+                                <b>* Chú thích:</b> Quỹ thưởng do HRM điều tiết dựa trên đóng góp: Hunter (60-70%) - Support (30-40%). Bonus Deal đầu áp dụng nếu nhân sự phát sinh giao dịch trong 03 tháng đầu.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <!-- Section 5: Master Operational Matrix - THE CORE UPDATED -->
+        <section id="ma-tran" class="space-y-12 scroll-mt-20">
+            <div class="text-center max-w-4xl mx-auto space-y-4">
+                <h2 class="text-3xl font-heading font-extrabold text-svh-navy uppercase">Ma Trận Vận Hành Tuyển Dụng Tổng Lực SVH 2026</h2>
+                <p class="text-gray-500 italic">Checklist chi tiết từng hành động từ Giai đoạn 0 đến Thực thi, tích hợp đầy đủ ngân sách và PIC.</p>
+            </div>
+
+            <div class="table-matrix-container shadow-2xl">
+                <table class="matrix-table">
+                    <thead>
+                        <tr>
+                            <th class="sticky-col">Trụ cột / Vệ tinh</th>
+                            <th>Hạng mục</th>
+                            <th>Hành động cụ thể</th>
+                            <th>Khung giờ / Thời hạn</th>
+                            <th>Tần suất</th>
+                            <th>P.I.C</th>
+                            <th>Phối hợp</th>
+                            <th>KPI Mục Tiêu</th>
+                            <th>Dự toán (VNĐ)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="row-phase">
+                            <td colspan="9">GIAI ĐOẠN 0: XÂY DỰNG NỀN MÓNG & "VŨ KHÍ" (Tuần 1-4)</td>
+                        </tr>
+                        <tr>
+                            <td class="sticky-col">Nền tảng</td>
+                            <td>EVP Master</td>
+                            <td>Xác định 3 điểm sát thương; Chốt thông điệp chuẩn</td>
+                            <td>Tuần 1</td>
+                            <td>1 lần</td>
+                            <td>HRM</td>
+                            <td>BLĐ</td>
+                            <td>Bộ EVP chuẩn</td>
+                            <td class="font-bold">0</td>
+                        </tr>
+                        <tr>
+                            <td class="sticky-col">Vệ tinh D</td>
+                            <td>Social Setup</td>
+                            <td>Audit Page; Tạo Instagram, TikTok, Threads; Thiết kế Layout đồng bộ</td>
+                            <td>Tuần 1</td>
+                            <td>Duy trì</td>
+                            <td>Senior Recruiter</td>
+                            <td>MKT</td>
+                            <td>5 kênh chuẩn</td>
+                            <td class="font-bold">0</td>
+                        </tr>
+                        <tr>
+                            <td class="sticky-col">Vệ tinh D</td>
+                            <td>Content Calendar</td>
+                            <td>Xác định 3 tuyến bài C1, C2, C3; Lập lịch đăng mẫu 30 ngày</td>
+                            <td>Tuần 2</td>
+                            <td>Hàng tháng</td>
+                            <td>Senior Recruiter</td>
+                            <td>MKT</td>
+                            <td>01 Calendar</td>
+                            <td class="font-bold">0</td>
+                        </tr>
+                        <tr>
+                            <td class="sticky-col">Hệ thống</td>
+                            <td>Digital HQ</td>
+                            <td>Mua Domain; Xây Landing Page & Chatbot phản hồi tự động</td>
+                            <td>Tuần 1-2</td>
+                            <td>1 lần</td>
+                            <td>IT</td>
+                            <td>Senior / MKT</td>
+                            <td>01 Phễu trung tâm</td>
+                            <td class="font-bold">2.000.000</td>
+                        </tr>
+                        <tr>
+                            <td class="sticky-col">Vũ khí</td>
+                            <td>A2 / A1 / B</td>
+                            <td>Sản xuất E-book chuyển nghề; Thiết kế Pitch Deck chào Leader/Chủ sàn</td>
+                            <td>Tuần 2-3</td>
+                            <td>Hàng quý</td>
+                            <td>Senior Recruiter</td>
+                            <td>MKT / BLĐ</td>
+                            <td>Bộ tài liệu chốt Sale</td>
+                            <td class="font-bold">0</td>
+                        </tr>
+                        <tr class="row-phase">
+                            <td colspan="9">GIAI ĐOẠN 1: VẬN HÀNH THỰC CHIẾN TỔNG LỰC (DAILY & WEEKLY)</td>
+                        </tr>
+                        <tr>
+                            <td class="sticky-col">Trụ cột A</td>
+                            <td>Job Posting</td>
+                            <td>Mix nội dung & hình ảnh; Đăng 50 tin trực diện tại Group mục tiêu</td>
+                            <td>07:30 / 11:30</td>
+                            <td>50 tin/ngày</td>
+                            <td>03 HCNS Vệ tinh</td>
+                            <td>Senior</td>
+                            <td>3-5 CV/ngày/người</td>
+                            <td class="font-bold">0</td>
+                        </tr>
+                        <tr>
+                            <td class="sticky-col">Trụ cột A</td>
+                            <td>Hunting</td>
+                            <td>Lọc Profile; Nhắn tin InMail mời cafe đối thoại chiến lược</td>
+                            <td>09:30 - 11:30</td>
+                            <td>15 người/ngày</td>
+                            <td>Senior / HRM</td>
+                            <td>BLĐ</td>
+                            <td>1 cuộc hẹn/tuần</td>
+                            <td class="font-bold">15.000.000*</td>
+                        </tr>
+                        <tr>
+                            <td class="sticky-col">Điều phối (NSTH)</td>
+                            <td>Bump Bài</td>
+                            <td>Sử dụng nick phụ đẩy các bài Job Post sáng/trưa lên Top Group</td>
+                            <td>14:30 - 15:30</td>
+                            <td>03 lần/ngày</td>
+                            <td><b>NSTH</b></td>
+                            <td>-</td>
+                            <td>Luôn Top 5 Group</td>
+                            <td class="font-bold">0</td>
+                        </tr>
+                        <tr>
+                            <td class="sticky-col">Vệ tinh D</td>
+                            <td>Seeding</td>
+                            <td>Thả link Landing Page vào bài thảo luận; Điều hướng đối thủ</td>
+                            <td>11:30 - 13:00</td>
+                            <td>20 comment</td>
+                            <td>Team HCNS</td>
+                            <td>-</td>
+                            <td>10 Click/ngày</td>
+                            <td class="font-bold">0</td>
+                        </tr>
+                        <tr>
+                            <td class="sticky-col">Vệ tinh D</td>
+                            <td>Video TikTok/Insta</td>
+                            <td>Quay kịch bản Lifestyle, Teambuilding, Sếp Mentor</td>
+                            <td>20:30 - 22:30</td>
+                            <td>02 clip/tuần</td>
+                            <td><b>NSTH</b></td>
+                            <td>MKT</td>
+                            <td>5.000 views/clip</td>
+                            <td class="font-bold">0</td>
+                        </tr>
+                        <tr>
+                            <td class="sticky-col">Trụ cột B</td>
+                            <td>Ngoại giao B</td>
+                            <td>Tiếp cận Chủ sàn; Tổ chức buổi <b>thăm văn phòng</b> sàn F2, F3</td>
+                            <td>Theo lịch</td>
+                            <td>02 sàn/tháng</td>
+                            <td>HRM / BLĐ</td>
+                            <td>BO</td>
+                            <td>01 Sàn hợp tác</td>
+                            <td class="font-bold">15.000.000*</td>
+                        </tr>
+                        <tr>
+                            <td class="sticky-col">Trụ cột C</td>
+                            <td>Mini App / Ads</td>
+                            <td>Vận hành App CTV; Chạy quảng cáo Ads cao điểm dự án</td>
+                            <td>Theo dự án</td>
+                            <td>Duy trì</td>
+                            <td>IT / MKT</td>
+                            <td><b>NSTH</b></td>
+                            <td>Ra Lead CV trực tiếp</td>
+                            <td class="font-bold">35.000.000</td>
+                        </tr>
+                        <tr>
+                            <td class="sticky-col">Chiến dịch</td>
+                            <td>Workshop</td>
+                            <td>Lên Agenda; Chạy Ads đăng ký; Tổ chức & Chốt phỏng vấn nhanh</td>
+                            <td>Định kỳ quý</td>
+                            <td>01 buổi/quý</td>
+                            <td>Toàn Team</td>
+                            <td>MKT / BLĐ</td>
+                            <td>30 ứng viên/buổi</td>
+                            <td class="font-bold">30.000.000</td>
+                        </tr>
+                        <tr class="row-total">
+                            <td colspan="8" class="text-right p-4 uppercase italic">TỔNG NGÂN SÁCH DỰ TOÁN NĂM 2026:</td>
+                            <td class="p-4 text-svh-gold text-lg tracking-tighter">82.000.000 VNĐ</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Final Approval CTA -->
+        <section id="approval" class="pt-12 text-center">
+            <div class="bg-svh-navy rounded-[3rem] p-12 md:p-20 text-white shadow-2xl relative overflow-hidden text-glow">
+                <div class="absolute inset-0 bg-svh-gold opacity-5 pointer-events-none"></div>
+                <h2 class="text-4xl font-heading font-extrabold mb-8 uppercase tracking-tight">Đề Xuất Phê Duyệt</h2>
+                <p class="text-blue-100 max-w-3xl mx-auto mb-12 text-lg font-light leading-relaxed">
+                    Kế hoạch tuyển dụng 2026 đã sẵn sàng với bộ công cụ chuẩn hóa, mô hình teamwork bổ trợ và vệ tinh truyền thông mạnh mẽ. Đây là thời điểm vàng để SVH nâng cấp bộ máy nhân sự.
+                </p>
+                
+                <div class="flex flex-col md:flex-row justify-center items-center gap-8 mb-12">
+                    <div class="flex flex-col items-center">
+                        <span class="text-4xl font-black text-svh-gold">82M</span>
+                        <span class="text-[10px] uppercase font-bold tracking-[0.2em] text-blue-300">Tổng ngân sách</span>
+                    </div>
+                    <div class="w-px h-12 bg-white/20 hidden md:block"></div>
+                    <div class="flex flex-col items-center">
+                        <span class="text-4xl font-black text-svh-gold">+150</span>
+                        <span class="text-[10px] uppercase font-bold tracking-[0.2em] text-blue-300">KPI Onboard</span>
+                    </div>
+                </div>
+
+                <button class="bg-svh-gold text-svh-navy text-xl font-black px-16 py-6 rounded-2xl shadow-xl hover:scale-105 active:scale-95 transition-all uppercase tracking-[0.1em]">
+                    Phê Duyệt Thực Hiện
+                </button>
+                <p class="mt-8 text-xs text-blue-300 italic uppercase">Báo cáo bởi: Phòng HCNS SVH</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white py-12 px-6 border-t text-center text-gray-400">
+        <p class="text-xs font-bold tracking-widest uppercase mb-2">Sao Vang Holdings © 2026 Recruitment Portfolio</p>
+        <p class="text-[10px] opacity-60">Tài liệu bảo mật. Chỉ dành cho Ban Lãnh Đạo phê duyệt.</p>
+    </footer>
+
+    <script>
+        // --- UTILITY: Label Wrapping Logic for Chart.js ---
+        function wrapLabel(label, maxChars = 16) {
+            if (typeof label !== 'string') return label;
+            const words = label.split(' ');
+            let lines = [];
+            let currentLine = '';
+            
+            words.forEach(word => {
+                if ((currentLine + word).length > maxChars) {
+                    if (currentLine.length > 0) lines.push(currentLine.trim());
+                    currentLine = word + ' ';
+                } else {
+                    currentLine += word + ' ';
+                }
+            });
+            if (currentLine.trim().length > 0) lines.push(currentLine.trim());
+            return lines.length > 1 ? lines : label;
+        }
+
+        // --- UTILITY: Shared Tooltip Plugin Config ---
+        const multilineTooltipPlugin = {
+            tooltip: {
+                callbacks: {
+                    title: function(tooltipItems) {
+                        const item = tooltipItems[0];
+                        let label = item.chart.data.labels[item.dataIndex];
+                        if (Array.isArray(label)) {
+                            return label.join(' ');
+                        } else {
+                            return label;
+                        }
+                    }
+                }
+            }
+        };
+
+        // --- CHART 1: Pillar Structure (Doughnut) ---
+        const pillarCtx = document.getElementById('pillarChart').getContext('2d');
+        new Chart(pillarCtx, {
+            type: 'doughnut',
+            data: {
+                labels: [wrapLabel('Pillar A: Trực Diện (70%)'), wrapLabel('Pillar B: Hợp Nhất (20%)'), wrapLabel('Pillar C: Đột Phá (10%)')],
+                datasets: [{
+                    data: [70, 20, 10],
+                    backgroundColor: ['#1e3a8a', '#f59e0b', '#10b981'],
+                    borderWidth: 4,
+                    borderColor: '#ffffff',
+                    hoverOffset: 20
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '65%',
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: { font: { family: 'Inter', size: 11, weight: 'bold' }, padding: 25 }
+                    },
+                    ...multilineTooltipPlugin
+                }
+            }
+        });
+
+        // --- CHART 2: Target Audience Synergy (Radar) ---
+        const targetCtx = document.getElementById('targetChart').getContext('2d');
+        new Chart(targetCtx, {
+            type: 'radar',
+            data: {
+                labels: [
+                    wrapLabel('A1: Pháp Lý & Kinh Nghiệm'),
+                    wrapLabel('A2: Tài Chính & Kỹ Năng'),
+                    wrapLabel('A3: Công Nghệ & AI'),
+                    wrapLabel('B: Hợp Lực Quy Tụ'),
+                    wrapLabel('C: Đột Phá Data')
+                ],
+                datasets: [{
+                    label: 'Mức độ đóng góp hệ sinh thái',
+                    data: [90, 95, 85, 90, 80],
+                    fill: true,
+                    backgroundColor: 'rgba(245, 158, 11, 0.2)',
+                    borderColor: '#f59e0b',
+                    pointBackgroundColor: '#f59e0b',
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: '#f59e0b'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        angleLines: { display: true },
+                        suggestedMin: 50,
+                        suggestedMax: 100,
+                        ticks: { display: false }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    ...multilineTooltipPlugin
+                }
+            }
+        });
+    </script>
+</body>
+</html>
